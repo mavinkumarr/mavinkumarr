@@ -1,39 +1,24 @@
-# Hi, I’m Mavin Kumar 👋  
+# Hi, I'm Mavin Kumar 👋
 
-🚀 Full Stack Developer | 🎮 Game Dev Enthusiast | 🎨 Tech + Design Hybrid  
+Full Stack Developer building web applications, experimenting with AI workflows, and turning ideas into products.
 
-I’m a **Full Stack Developer** based in Malaysia, where I build **web and mobile applications** using modern frontend and backend technologies.  
-I enjoy creating **interactive, user-centric experiences** that blend **clean UI, solid logic, and playful creativity**.
+## Currently
 
----
+* 🚀 Building full stack applications with React & Laravel
+* 🤖 Exploring AI-assisted development and rapid prototyping
+* 🎨 Applying design thinking to create better user experiences
+* 📚 Learning something new every day
 
-## 👨‍💻 What I Do
+## Today I Might Be
 
-- 🌐 **Frontend Development** (Web & Mobile)
-- 🧩 **Full Stack Development** (Frontend ↔ Backend integration)
-- 🎮 **Game Development** (Unity, C# – 2D Pixel Art Games)
-- 🎨 **UI/UX & Visual Design** (Design systems, animations, polish)
+* Fixing a frontend bug that shouldn't exist
+* Integrating an API and wondering why it worked on the first try
+* Refactoring code I wrote yesterday
+* Testing AI-generated code against reality
+* Building side projects that teach me something new
 
-I come from a **multimedia + computer science** background, which means I care deeply about **how things look, feel, and work together** — not just whether they compile.
+## Tech I Work With
 
----
+React • JavaScript • Laravel • PHP • MySQL • Tailwind CSS • Docker • Firebase • Git
 
-## 🧠 My Developer Philosophy
-
-> “AI can generate code, but **context, creativity, and execution** still belong to humans.”
-
-I focus on:
-- Strong fundamentals  
-- System thinking  
-- UI polish & UX decisions  
-- Building things people actually enjoy using  
-
----
-
-## 📫 Let’s Connect
-
-- 💼 LinkedIn: *https://www.linkedin.com/in/mavinkumarr/*   
-
----
-
-⭐ If you like my work, feel free to star a repo or reach out — always happy to collaborate.
+> Building things that are useful, learning from things that break.
